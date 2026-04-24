@@ -26,7 +26,7 @@ namespace HKdemo_19_
     //    private int m_lUserID = -1;// 用户ID，登录成功后返回的用户ID，后续操作需要使用该用户ID
     //    private uint iLastErr;
     //    private bool m_bInitSDK; // SDK初始化标志
-    //    private Int32 m_lRealHandle = -1;// 实时预览句柄，成功后返回大于等于0的值，后续操作需要使用该句柄
+    //    private Int32 m_lRealHandle = -1;// 
     //    private bool m_bRecord;
     //    public int m_lChannel = 1;// 通道号
     //    private bool m_bTalk;
